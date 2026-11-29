@@ -2,9 +2,9 @@
 
 I'm Donato, and this is your daily fortune:
 
-> 🥠 The fortune you seek is in another cookie.
+> 🥠 He who laughs at himself never runs out of things to laugh at.
 
-Last update: Sat Nov 28 13:44:41 2026
+Last update: Sun Nov 29 13:51:41 2026
 
 ### Connect with me on LinkedIn to stay updated!
 
