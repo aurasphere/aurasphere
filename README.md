@@ -2,9 +2,9 @@
 
 I'm Donato, and this is your daily fortune:
 
-> 🥠 He who laughs last is laughing at you.
+> 🥠 Hard work pays off in the future. Laziness pays off now.
 
-Last update: Sat Dec  5 13:54:11 2026
+Last update: Sun Dec  6 14:02:18 2026
 
 ### Connect with me on LinkedIn to stay updated!
 
