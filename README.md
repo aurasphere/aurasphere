@@ -2,9 +2,9 @@
 
 I'm Donato, and this is your daily fortune:
 
-> 🥠 You can always find happiness at work on Friday.
+> 🥠 Help! I am being held prisoner in a fortune cookie factory.
 
-Last update: Thu Dec 10 20:24:00 2026
+Last update: Fri Dec 11 21:31:22 2026
 
 ### Connect with me on LinkedIn to stay updated!
 
