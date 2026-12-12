@@ -2,9 +2,9 @@
 
 I'm Donato, and this is your daily fortune:
 
-> 🥠 Help! I am being held prisoner in a fortune cookie factory.
+> 🥠 I cannot help you, for I am just a cookie.
 
-Last update: Fri Dec 11 21:31:22 2026
+Last update: Sat Dec 12 20:15:05 2026
 
 ### Connect with me on LinkedIn to stay updated!
 
