@@ -2,9 +2,9 @@
 
 I'm Donato, and this is your daily fortune:
 
-> 🥠 I cannot help you, for I am just a cookie.
+> 🥠 There is no mistake so great as that of being always right.
 
-Last update: Sat Dec 12 20:15:05 2026
+Last update: Sun Dec 13 19:36:03 2026
 
 ### Connect with me on LinkedIn to stay updated!
 
