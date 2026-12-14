@@ -2,9 +2,9 @@
 
 I'm Donato, and this is your daily fortune:
 
-> 🥠 There is no mistake so great as that of being always right.
+> 🥠 Your resemblance to a muppet will prevent the world from taking you seriously.
 
-Last update: Sun Dec 13 19:36:03 2026
+Last update: Mon Dec 14 21:47:56 2026
 
 ### Connect with me on LinkedIn to stay updated!
 
