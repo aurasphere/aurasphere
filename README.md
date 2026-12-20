@@ -2,9 +2,9 @@
 
 I'm Donato, and this is your daily fortune:
 
-> 🥠 You will marry a professional athlete - if competitive eating can be considered a sport.
+> 🥠 Ask not what your fortune cookie can do for you but what you can do for your fortune cookie.
 
-Last update: Sat Dec 19 10:22:54 2026
+Last update: Sun Dec 20 10:29:13 2026
 
 ### Connect with me on LinkedIn to stay updated!
 
