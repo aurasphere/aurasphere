@@ -2,9 +2,9 @@
 
 I'm Donato, and this is your daily fortune:
 
-> 🥠 Ask not what your fortune cookie can do for you but what you can do for your fortune cookie.
+> 🥠 He who throws dirt is losing ground.
 
-Last update: Sun Dec 20 10:29:13 2026
+Last update: Mon Dec 21 12:26:22 2026
 
 ### Connect with me on LinkedIn to stay updated!
 
